@@ -13,7 +13,7 @@ plugins {
     // Apply the java-library plugin for API and implementation separation.
     `java-library`
     id("maven-publish")
-    id("net.researchgate.release") version "3.2.0"
+    id("net.researchgate.release") version "4.0.0"
 }
 
 repositories {
